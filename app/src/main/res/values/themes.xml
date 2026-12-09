@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MeuDevCoder" parent="android:Theme.Material.NoActionBar">
+        <!-- Material 3 colors are applied by Compose (MaterialTheme). -->
+    </style>
+</resources>
